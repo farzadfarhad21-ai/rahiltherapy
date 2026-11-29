@@ -2686,3 +2686,18 @@
 [2026-11-28T08:17:52.632Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
 [2026-11-28T08:20:52.759Z] [WARN] Post-deploy check: https://rahiltherapy.com/articles/1795853842782-divorce-abroad → 404 (new pages usually go live with the git-push deploy a few minutes later; notify-telegram.js waits for it and pings IndexNow)
 [2026-11-28T08:20:52.759Z] [INFO] ========== Automation Completed Successfully in 252.4s ==========
+[2026-11-29T08:16:42.962Z] [INFO] ========== Daily Automation Started ==========
+[2026-11-29T08:16:42.965Z] [INFO] Selected topic: وسواس آسیب (Harm OCD)؛ وقتی از فکر صدمه زدن به دیگران وحشت دارید (Topic #67/74)
+[2026-11-29T08:16:42.966Z] [INFO] Generating article for topic: وسواس آسیب (Harm OCD)؛ وقتی از فکر صدمه زدن به دیگران وحشت دارید
+[2026-11-29T08:17:26.936Z] [INFO] Article created: articles/1795940246918-harm-ocd.html
+[2026-11-29T08:17:26.936Z] [INFO] Article generated: وسواس آسیب (Harm OCD)؛ وقتی از فکر صدمه زدن به دیگران وحشت دارید
+[2026-11-29T08:17:26.937Z] [INFO] Generating image via Segmind for topic: وسواس آسیب (Harm OCD)
+[2026-11-29T08:17:30.942Z] [INFO] Image saved: articles/1795940250491-harm-ocd.jpg
+[2026-11-29T08:17:30.942Z] [INFO] Updated article with new image: 1795940250491-harm-ocd.jpg
+[2026-11-29T08:17:30.944Z] [INFO] Updated blog.html with new article card
+[2026-11-29T08:17:30.944Z] [INFO] Updated sitemap.xml
+[2026-11-29T08:17:30.945Z] [INFO] Starting Vercel deployment...
+[2026-11-29T08:17:56.629Z] [INFO] Vercel deployment completed
+[2026-11-29T08:17:56.630Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
+[2026-11-29T08:20:56.693Z] [WARN] Post-deploy check: https://rahiltherapy.com/articles/1795940246918-harm-ocd → 404 (new pages usually go live with the git-push deploy a few minutes later; notify-telegram.js waits for it and pings IndexNow)
+[2026-11-29T08:20:56.693Z] [INFO] ========== Automation Completed Successfully in 253.7s ==========
