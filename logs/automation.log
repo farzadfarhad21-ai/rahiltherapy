@@ -2718,3 +2718,18 @@
 [2026-11-30T08:17:52.020Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
 [2026-11-30T08:20:52.183Z] [WARN] Post-deploy check: https://rahiltherapy.com/articles/1796026646893-symmetry-ocd → 404 (new pages usually go live with the git-push deploy a few minutes later; notify-telegram.js waits for it and pings IndexNow)
 [2026-11-30T08:20:52.183Z] [INFO] ========== Automation Completed Successfully in 252.9s ==========
+[2026-12-01T08:16:45.375Z] [INFO] ========== Daily Automation Started ==========
+[2026-12-01T08:16:45.377Z] [INFO] Selected topic: اختلال اضطراب فراگیر (GAD)؛ نگرانی‌ای که هیچ‌وقت خاموش نمی‌شود (Topic #69/74)
+[2026-12-01T08:16:45.378Z] [INFO] Generating article for topic: اختلال اضطراب فراگیر (GAD)؛ نگرانی‌ای که هیچ‌وقت خاموش نمی‌شود
+[2026-12-01T08:17:29.506Z] [INFO] Article created: articles/1796113049491-gad.html
+[2026-12-01T08:17:29.506Z] [INFO] Article generated: اضطراب فراگیر (GAD): وقتی نگرانی هیچ‌وقت تعطیل نمی‌شود
+[2026-12-01T08:17:29.506Z] [INFO] Generating image via Segmind for topic: اختلال اضطراب فراگیر (GAD)
+[2026-12-01T08:17:34.244Z] [INFO] Image saved: articles/1796113053690-gad.jpg
+[2026-12-01T08:17:34.245Z] [INFO] Updated article with new image: 1796113053690-gad.jpg
+[2026-12-01T08:17:34.246Z] [INFO] Updated blog.html with new article card
+[2026-12-01T08:17:34.246Z] [INFO] Updated sitemap.xml
+[2026-12-01T08:17:34.247Z] [INFO] Starting Vercel deployment...
+[2026-12-01T08:17:56.070Z] [INFO] Vercel deployment completed
+[2026-12-01T08:17:56.070Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
+[2026-12-01T08:20:56.309Z] [WARN] Post-deploy check: https://rahiltherapy.com/articles/1796113049491-gad → 404 (new pages usually go live with the git-push deploy a few minutes later; notify-telegram.js waits for it and pings IndexNow)
+[2026-12-01T08:20:56.310Z] [INFO] ========== Automation Completed Successfully in 250.9s ==========
