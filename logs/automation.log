@@ -2733,3 +2733,18 @@
 [2026-12-01T08:17:56.070Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
 [2026-12-01T08:20:56.309Z] [WARN] Post-deploy check: https://rahiltherapy.com/articles/1796113049491-gad → 404 (new pages usually go live with the git-push deploy a few minutes later; notify-telegram.js waits for it and pings IndexNow)
 [2026-12-01T08:20:56.310Z] [INFO] ========== Automation Completed Successfully in 250.9s ==========
+[2026-12-02T08:16:46.358Z] [INFO] ========== Daily Automation Started ==========
+[2026-12-02T08:16:46.359Z] [INFO] Selected topic: ترس از پرواز؛ چرا ذهن در هواپیما بدترین سناریو را می‌سازد و چگونه آرام شویم (Topic #70/74)
+[2026-12-02T08:16:46.360Z] [INFO] Generating article for topic: ترس از پرواز؛ چرا ذهن در هواپیما بدترین سناریو را می‌سازد و چگونه آرام شویم
+[2026-12-02T08:17:32.717Z] [INFO] Article created: articles/1796199452704-fear-of-flying.html
+[2026-12-02T08:17:32.717Z] [INFO] Article generated: ترس از پرواز: چرا ذهن در هواپیما بدترین سناریو را می‌سازد و چطور آرام شویم
+[2026-12-02T08:17:32.717Z] [INFO] Generating image via Segmind for topic: ترس از پرواز
+[2026-12-02T08:18:03.071Z] [INFO] Image saved: articles/1796199482664-fear-of-flying.jpg
+[2026-12-02T08:18:03.071Z] [INFO] Updated article with new image: 1796199482664-fear-of-flying.jpg
+[2026-12-02T08:18:03.073Z] [INFO] Updated blog.html with new article card
+[2026-12-02T08:18:03.073Z] [INFO] Updated sitemap.xml
+[2026-12-02T08:18:03.074Z] [INFO] Starting Vercel deployment...
+[2026-12-02T08:18:25.782Z] [INFO] Vercel deployment completed
+[2026-12-02T08:18:25.782Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
+[2026-12-02T08:21:25.950Z] [WARN] Post-deploy check: https://rahiltherapy.com/articles/1796199452704-fear-of-flying → 404 (new pages usually go live with the git-push deploy a few minutes later; notify-telegram.js waits for it and pings IndexNow)
+[2026-12-02T08:21:25.951Z] [INFO] ========== Automation Completed Successfully in 279.6s ==========
