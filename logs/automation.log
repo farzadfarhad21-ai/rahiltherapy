@@ -2763,3 +2763,18 @@
 [2026-12-03T08:18:37.141Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
 [2026-12-03T08:21:37.306Z] [WARN] Post-deploy check: https://rahiltherapy.com/articles/1796285853499-overthinking-relationships → 404 (new pages usually go live with the git-push deploy a few minutes later; notify-telegram.js waits for it and pings IndexNow)
 [2026-12-03T08:21:37.306Z] [INFO] ========== Automation Completed Successfully in 294.0s ==========
+[2026-12-04T08:16:43.127Z] [INFO] ========== Daily Automation Started ==========
+[2026-12-04T08:16:43.128Z] [INFO] Selected topic: دلبستگی آشفته (ترسان-اجتنابی)؛ وقتی هم نزدیکی را می‌خواهید هم از آن می‌ترسید (Topic #72/74)
+[2026-12-04T08:16:43.129Z] [INFO] Generating article for topic: دلبستگی آشفته (ترسان-اجتنابی)؛ وقتی هم نزدیکی را می‌خواهید هم از آن می‌ترسید
+[2026-12-04T08:17:29.939Z] [INFO] Article created: articles/1796372249929-fearful-attachment.html
+[2026-12-04T08:17:29.940Z] [INFO] Article generated: چرا وقتی کسی نزدیک می‌شود، هم دلم می‌خواهد و هم فرار می‌کنم؟ نگاهی به دلبستگی ترسان-اجتنابی
+[2026-12-04T08:17:29.940Z] [INFO] Generating image via Segmind for topic: دلبستگی آشفته
+[2026-12-04T08:17:35.011Z] [INFO] Image saved: articles/1796372254526-fearful-attachment.jpg
+[2026-12-04T08:17:35.012Z] [INFO] Updated article with new image: 1796372254526-fearful-attachment.jpg
+[2026-12-04T08:17:35.013Z] [INFO] Updated blog.html with new article card
+[2026-12-04T08:17:35.014Z] [INFO] Updated sitemap.xml
+[2026-12-04T08:17:35.014Z] [INFO] Starting Vercel deployment...
+[2026-12-04T08:17:59.409Z] [INFO] Vercel deployment completed
+[2026-12-04T08:17:59.409Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
+[2026-12-04T08:20:59.686Z] [WARN] Post-deploy check: https://rahiltherapy.com/articles/1796372249929-fearful-attachment → 404 (new pages usually go live with the git-push deploy a few minutes later; notify-telegram.js waits for it and pings IndexNow)
+[2026-12-04T08:20:59.686Z] [INFO] ========== Automation Completed Successfully in 256.6s ==========
