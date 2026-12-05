@@ -2778,3 +2778,18 @@
 [2026-12-04T08:17:59.409Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
 [2026-12-04T08:20:59.686Z] [WARN] Post-deploy check: https://rahiltherapy.com/articles/1796372249929-fearful-attachment → 404 (new pages usually go live with the git-push deploy a few minutes later; notify-telegram.js waits for it and pings IndexNow)
 [2026-12-04T08:20:59.686Z] [INFO] ========== Automation Completed Successfully in 256.6s ==========
+[2026-12-05T08:16:41.866Z] [INFO] ========== Daily Automation Started ==========
+[2026-12-05T08:16:41.868Z] [INFO] Selected topic: نشانه‌های رابطهٔ کنترل‌گر؛ وقتی محبت به محدودیت تبدیل می‌شود (Topic #73/74)
+[2026-12-05T08:16:41.870Z] [INFO] Generating article for topic: نشانه‌های رابطهٔ کنترل‌گر؛ وقتی محبت به محدودیت تبدیل می‌شود
+[2026-12-05T08:17:26.940Z] [INFO] Article created: articles/1796458646922-controlling-relationship.html
+[2026-12-05T08:17:26.941Z] [INFO] Article generated: نشانه‌های رابطهٔ کنترل‌گر: از کجا بفهمیم محبت به محدودیت تبدیل شده است؟
+[2026-12-05T08:17:26.941Z] [INFO] Generating image via Segmind for topic: رابطه کنترل‌گر
+[2026-12-05T08:17:32.091Z] [INFO] Image saved: articles/1796458651453-controlling-relationship.jpg
+[2026-12-05T08:17:32.092Z] [INFO] Updated article with new image: 1796458651453-controlling-relationship.jpg
+[2026-12-05T08:17:32.093Z] [INFO] Updated blog.html with new article card
+[2026-12-05T08:17:32.094Z] [INFO] Updated sitemap.xml
+[2026-12-05T08:17:32.095Z] [INFO] Starting Vercel deployment...
+[2026-12-05T08:17:59.060Z] [INFO] Vercel deployment completed
+[2026-12-05T08:17:59.060Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
+[2026-12-05T08:20:59.278Z] [WARN] Post-deploy check: https://rahiltherapy.com/articles/1796458646922-controlling-relationship → 404 (new pages usually go live with the git-push deploy a few minutes later; notify-telegram.js waits for it and pings IndexNow)
+[2026-12-05T08:20:59.278Z] [INFO] ========== Automation Completed Successfully in 257.4s ==========
