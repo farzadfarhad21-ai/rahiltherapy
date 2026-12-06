@@ -2793,3 +2793,18 @@
 [2026-12-05T08:17:59.060Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
 [2026-12-05T08:20:59.278Z] [WARN] Post-deploy check: https://rahiltherapy.com/articles/1796458646922-controlling-relationship → 404 (new pages usually go live with the git-push deploy a few minutes later; notify-telegram.js waits for it and pings IndexNow)
 [2026-12-05T08:20:59.278Z] [INFO] ========== Automation Completed Successfully in 257.4s ==========
+[2026-12-06T08:16:40.512Z] [INFO] ========== Daily Automation Started ==========
+[2026-12-06T08:16:40.514Z] [INFO] Selected topic: ترس از تنها ماندن؛ وقتی نگرانی از تنهایی انتخاب‌ها را می‌سازد (Topic #74/74)
+[2026-12-06T08:16:40.515Z] [INFO] Generating article for topic: ترس از تنها ماندن؛ وقتی نگرانی از تنهایی انتخاب‌ها را می‌سازد
+[2026-12-06T08:17:30.967Z] [INFO] Article created: articles/1796545050953-fear-of-being-single.html
+[2026-12-06T08:17:30.967Z] [INFO] Article generated: ترس از تنها ماندن: وقتی نگرانی از تنهایی انتخاب‌های شما را می‌سازد
+[2026-12-06T08:17:30.968Z] [INFO] Generating image via Segmind for topic: ترس از تنها ماندن
+[2026-12-06T08:17:35.714Z] [INFO] Image saved: articles/1796545055283-fear-of-being-single.jpg
+[2026-12-06T08:17:35.715Z] [INFO] Updated article with new image: 1796545055283-fear-of-being-single.jpg
+[2026-12-06T08:17:35.716Z] [INFO] Updated blog.html with new article card
+[2026-12-06T08:17:35.716Z] [INFO] Updated sitemap.xml
+[2026-12-06T08:17:35.717Z] [INFO] Starting Vercel deployment...
+[2026-12-06T08:18:11.740Z] [INFO] Vercel deployment completed
+[2026-12-06T08:18:11.740Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
+[2026-12-06T08:21:12.021Z] [WARN] Post-deploy check: https://rahiltherapy.com/articles/1796545050953-fear-of-being-single → 404 (new pages usually go live with the git-push deploy a few minutes later; notify-telegram.js waits for it and pings IndexNow)
+[2026-12-06T08:21:12.022Z] [INFO] ========== Automation Completed Successfully in 271.5s ==========
