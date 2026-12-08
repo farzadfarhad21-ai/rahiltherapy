@@ -2808,3 +2808,16 @@
 [2026-12-06T08:18:11.740Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
 [2026-12-06T08:21:12.021Z] [WARN] Post-deploy check: https://rahiltherapy.com/articles/1796545050953-fear-of-being-single → 404 (new pages usually go live with the git-push deploy a few minutes later; notify-telegram.js waits for it and pings IndexNow)
 [2026-12-06T08:21:12.022Z] [INFO] ========== Automation Completed Successfully in 271.5s ==========
+[2026-12-08T08:16:41.318Z] [INFO] ========== Daily Automation Started ==========
+[2026-12-08T08:16:41.321Z] [INFO] Selected topic: اضطراب؛ چرا بدن زنگ خطر می‌زند و چگونه آرامش کنیم (Topic #2/74)
+[2026-12-08T08:16:41.323Z] [INFO] Refreshing existing article for topic: اضطراب؛ چرا بدن زنگ خطر می‌زند و چگونه آرامش کنیم (1780736020076-anxiety.html)
+[2026-12-08T08:17:59.115Z] [INFO] Article refreshed: articles/1780736020076-anxiety.html (1490w → 1694w)
+[2026-12-08T08:17:59.116Z] [INFO] Article refreshed: اضطراب؛ چرا بدن زنگ خطر می‌زند و چگونه آرامش کنیم
+[2026-12-08T08:17:59.118Z] [INFO] Updated blog.html (refreshed card + featured slot)
+[2026-12-08T08:17:59.119Z] [INFO] Updated sitemap.xml (lastmod bumped)
+[2026-12-08T08:17:59.120Z] [INFO] Starting Vercel deployment...
+[2026-12-08T08:18:30.090Z] [INFO] Vercel deployment completed
+[2026-12-08T08:18:30.091Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
+[2026-12-08T08:21:30.327Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1780736020076-anxiety → 200
+[2026-12-08T08:21:30.997Z] [INFO] IndexNow: submitted 2 URL(s) → 200
+[2026-12-08T08:21:30.998Z] [INFO] ========== Automation Completed Successfully in 289.7s ==========
