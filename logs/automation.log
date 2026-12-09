@@ -2821,3 +2821,16 @@
 [2026-12-08T08:21:30.327Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1780736020076-anxiety → 200
 [2026-12-08T08:21:30.997Z] [INFO] IndexNow: submitted 2 URL(s) → 200
 [2026-12-08T08:21:30.998Z] [INFO] ========== Automation Completed Successfully in 289.7s ==========
+[2026-12-09T08:16:43.381Z] [INFO] ========== Daily Automation Started ==========
+[2026-12-09T08:16:43.383Z] [INFO] Selected topic: مقابله با تنبلی و اهمال‌کاری؛ چرا شروع کردن سخت‌تر از انجام دادن است (Topic #3/74)
+[2026-12-09T08:16:43.384Z] [INFO] Refreshing existing article for topic: مقابله با تنبلی و اهمال‌کاری؛ چرا شروع کردن سخت‌تر از انجام دادن است (1789546664189-procrastination.html)
+[2026-12-09T08:18:08.017Z] [INFO] Article refreshed: articles/1789546664189-procrastination.html (1646w → 2110w)
+[2026-12-09T08:18:08.018Z] [INFO] Article refreshed: مقابله با تنبلی و اهمال‌کاری؛ چرا شروع کردن سخت‌تر از انجام دادن است
+[2026-12-09T08:18:08.020Z] [INFO] Updated blog.html (refreshed card + featured slot)
+[2026-12-09T08:18:08.021Z] [INFO] Updated sitemap.xml (lastmod bumped)
+[2026-12-09T08:18:08.021Z] [INFO] Starting Vercel deployment...
+[2026-12-09T08:18:31.982Z] [INFO] Vercel deployment completed
+[2026-12-09T08:18:31.983Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
+[2026-12-09T08:21:32.212Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1789546664189-procrastination → 200
+[2026-12-09T08:21:32.932Z] [INFO] IndexNow: submitted 2 URL(s) → 200
+[2026-12-09T08:21:32.932Z] [INFO] ========== Automation Completed Successfully in 289.5s ==========
