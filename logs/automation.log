@@ -2834,3 +2834,18 @@
 [2026-12-09T08:21:32.212Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1789546664189-procrastination → 200
 [2026-12-09T08:21:32.932Z] [INFO] IndexNow: submitted 2 URL(s) → 200
 [2026-12-09T08:21:32.932Z] [INFO] ========== Automation Completed Successfully in 289.5s ==========
+[2026-12-10T08:16:45.627Z] [INFO] ========== Daily Automation Started ==========
+[2026-12-10T08:16:45.629Z] [INFO] Selected topic: وسواس وارسی؛ وقتی چک کردن در، گاز و قفل تمام نمی‌شود (Topic #4/74)
+[2026-12-10T08:16:45.630Z] [INFO] Generating article for topic: وسواس وارسی؛ وقتی چک کردن در، گاز و قفل تمام نمی‌شود
+[2026-12-10T08:17:31.942Z] [INFO] Article created: articles/1796890651929-checking-ocd.html
+[2026-12-10T08:17:31.942Z] [INFO] Article generated: وسواس وارسی: چرا بعد از سومین بار چک کردن در، هنوز مطمئن نیستید؟
+[2026-12-10T08:17:31.942Z] [INFO] Generating image via Segmind for topic: وسواس وارسی
+[2026-12-10T08:17:36.170Z] [INFO] Image saved: articles/1796890655547-checking-ocd.jpg
+[2026-12-10T08:17:36.171Z] [INFO] Updated article with new image: 1796890655547-checking-ocd.jpg
+[2026-12-10T08:17:36.172Z] [INFO] Updated blog.html with new article card
+[2026-12-10T08:17:36.172Z] [INFO] Updated sitemap.xml
+[2026-12-10T08:17:36.173Z] [INFO] Starting Vercel deployment...
+[2026-12-10T08:17:57.996Z] [INFO] Vercel deployment completed
+[2026-12-10T08:17:57.997Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
+[2026-12-10T08:20:58.083Z] [WARN] Post-deploy check: https://rahiltherapy.com/articles/1796890651929-checking-ocd → 404 (new pages usually go live with the git-push deploy a few minutes later; notify-telegram.js waits for it and pings IndexNow)
+[2026-12-10T08:20:58.084Z] [INFO] ========== Automation Completed Successfully in 252.5s ==========
