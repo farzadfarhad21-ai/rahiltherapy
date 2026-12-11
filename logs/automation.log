@@ -2849,3 +2849,18 @@
 [2026-12-10T08:17:57.997Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
 [2026-12-10T08:20:58.083Z] [WARN] Post-deploy check: https://rahiltherapy.com/articles/1796890651929-checking-ocd → 404 (new pages usually go live with the git-push deploy a few minutes later; notify-telegram.js waits for it and pings IndexNow)
 [2026-12-10T08:20:58.084Z] [INFO] ========== Automation Completed Successfully in 252.5s ==========
+[2026-12-11T08:16:43.294Z] [INFO] ========== Daily Automation Started ==========
+[2026-12-11T08:16:43.296Z] [INFO] Selected topic: وسواس رابطه (ROCD)؛ وقتی شک به عشق و شریک زندگی رها نمی‌کند (Topic #5/74)
+[2026-12-11T08:16:43.297Z] [INFO] Generating article for topic: وسواس رابطه (ROCD)؛ وقتی شک به عشق و شریک زندگی رها نمی‌کند
+[2026-12-11T08:17:41.766Z] [INFO] Article created: articles/1796977061748-relationship-ocd.html
+[2026-12-11T08:17:41.766Z] [INFO] Article generated: وسواس رابطه (ROCD)؛ وقتی شک به عشق و شریک زندگی رها نمی‌کند
+[2026-12-11T08:17:41.766Z] [INFO] Generating image via Segmind for topic: وسواس رابطه (ROCD)
+[2026-12-11T08:17:46.444Z] [INFO] Image saved: articles/1796977065763-relationship-ocd.jpg
+[2026-12-11T08:17:46.444Z] [INFO] Updated article with new image: 1796977065763-relationship-ocd.jpg
+[2026-12-11T08:17:46.446Z] [INFO] Updated blog.html with new article card
+[2026-12-11T08:17:46.446Z] [INFO] Updated sitemap.xml
+[2026-12-11T08:17:46.447Z] [INFO] Starting Vercel deployment...
+[2026-12-11T08:18:12.112Z] [INFO] Vercel deployment completed
+[2026-12-11T08:18:12.112Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
+[2026-12-11T08:21:12.334Z] [WARN] Post-deploy check: https://rahiltherapy.com/articles/1796977061748-relationship-ocd → 404 (new pages usually go live with the git-push deploy a few minutes later; notify-telegram.js waits for it and pings IndexNow)
+[2026-12-11T08:21:12.335Z] [INFO] ========== Automation Completed Successfully in 269.0s ==========
