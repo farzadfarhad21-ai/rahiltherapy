@@ -2864,3 +2864,17 @@
 [2026-12-11T08:18:12.112Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
 [2026-12-11T08:21:12.334Z] [WARN] Post-deploy check: https://rahiltherapy.com/articles/1796977061748-relationship-ocd → 404 (new pages usually go live with the git-push deploy a few minutes later; notify-telegram.js waits for it and pings IndexNow)
 [2026-12-11T08:21:12.335Z] [INFO] ========== Automation Completed Successfully in 269.0s ==========
+[2026-12-12T08:16:42.127Z] [INFO] ========== Daily Automation Started ==========
+[2026-12-12T08:16:42.129Z] [INFO] Selected topic: مدیریت احساسات؛ از سرکوب و انفجار تا پاسخ سنجیده (Topic #6/74)
+[2026-12-12T08:16:42.131Z] [INFO] Refreshing existing article for topic: مدیریت احساسات؛ از سرکوب و انفجار تا پاسخ سنجیده (1788941862817-emotion-regulation.html)
+[2026-12-12T08:19:05.152Z] [WARN] Refresh attempt 1 unparseable: stop_reason=max_tokens (TRUNCATED — raise MAX_OUTPUT_TOKENS), output_tokens=20000, has <article=true, has </article>=false, starts: "<!--DESCRIPTION:چرا سرکوب و انفجار هیجانی هر دو آسیب می‌زنند؟ با نگاهی علمی و بالینی، راه سوم یعنی پاسخ سنجیده به احساسات را قدم‌به‌قدم بشناسید.-->\n<article cla"
+[2026-12-12T08:20:39.795Z] [INFO] Article refreshed: articles/1788941862817-emotion-regulation.html (1459w → 1921w)
+[2026-12-12T08:20:39.796Z] [INFO] Article refreshed: مدیریت احساسات؛ از سرکوب و انفجار تا پاسخ سنجیده
+[2026-12-12T08:20:39.798Z] [INFO] Updated blog.html (refreshed card + featured slot)
+[2026-12-12T08:20:39.798Z] [INFO] Updated sitemap.xml (lastmod bumped)
+[2026-12-12T08:20:39.799Z] [INFO] Starting Vercel deployment...
+[2026-12-12T08:21:04.417Z] [INFO] Vercel deployment completed
+[2026-12-12T08:21:04.417Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
+[2026-12-12T08:24:04.865Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1788941862817-emotion-regulation → 200
+[2026-12-12T08:24:06.243Z] [INFO] IndexNow: submitted 2 URL(s) → 200
+[2026-12-12T08:24:06.244Z] [INFO] ========== Automation Completed Successfully in 444.1s ==========
