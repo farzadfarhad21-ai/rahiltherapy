@@ -2878,3 +2878,16 @@
 [2026-12-12T08:24:04.865Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1788941862817-emotion-regulation → 200
 [2026-12-12T08:24:06.243Z] [INFO] IndexNow: submitted 2 URL(s) → 200
 [2026-12-12T08:24:06.244Z] [INFO] ========== Automation Completed Successfully in 444.1s ==========
+[2026-12-13T08:16:41.137Z] [INFO] ========== Daily Automation Started ==========
+[2026-12-13T08:16:41.139Z] [INFO] Selected topic: تنظیم هیجان؛ راهبردهای مؤثر و راهبردهایی که نتیجه معکوس می‌دهند (Topic #7/74)
+[2026-12-13T08:16:41.141Z] [INFO] Refreshing existing article for topic: تنظیم هیجان؛ راهبردهای مؤثر و راهبردهایی که نتیجه معکوس می‌دهند (1788941862817-emotion-regulation.html)
+[2026-12-13T08:18:57.667Z] [INFO] Article refreshed: articles/1788941862817-emotion-regulation.html (1921w → 2287w)
+[2026-12-13T08:18:57.668Z] [INFO] Article refreshed: مدیریت احساسات؛ از سرکوب و انفجار تا پاسخ سنجیده
+[2026-12-13T08:18:57.670Z] [INFO] Updated blog.html (refreshed card + featured slot)
+[2026-12-13T08:18:57.670Z] [INFO] Updated sitemap.xml (lastmod bumped)
+[2026-12-13T08:18:57.672Z] [INFO] Starting Vercel deployment...
+[2026-12-13T08:19:21.414Z] [INFO] Vercel deployment completed
+[2026-12-13T08:19:21.415Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
+[2026-12-13T08:22:21.669Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1788941862817-emotion-regulation → 200
+[2026-12-13T08:22:22.844Z] [INFO] IndexNow: submitted 2 URL(s) → 200
+[2026-12-13T08:22:22.844Z] [INFO] ========== Automation Completed Successfully in 341.7s ==========
