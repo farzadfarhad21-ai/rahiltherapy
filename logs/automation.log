@@ -2891,3 +2891,18 @@
 [2026-12-13T08:22:21.669Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1788941862817-emotion-regulation → 200
 [2026-12-13T08:22:22.844Z] [INFO] IndexNow: submitted 2 URL(s) → 200
 [2026-12-13T08:22:22.844Z] [INFO] ========== Automation Completed Successfully in 341.7s ==========
+[2026-12-14T08:16:45.087Z] [INFO] ========== Daily Automation Started ==========
+[2026-12-14T08:16:45.089Z] [INFO] Selected topic: افکار مزاحم ناخواسته؛ چرا فکر ترسناک به معنای خواستن آن نیست (Topic #8/74)
+[2026-12-14T08:16:45.090Z] [INFO] Generating article for topic: افکار مزاحم ناخواسته؛ چرا فکر ترسناک به معنای خواستن آن نیست
+[2026-12-14T08:17:30.931Z] [INFO] Article created: articles/1797236250917-intrusive-thoughts.html
+[2026-12-14T08:17:30.931Z] [INFO] Article generated: افکار مزاحم ناخواسته: چرا فکر ترسناک به معنای خواستن آن نیست؟
+[2026-12-14T08:17:30.931Z] [INFO] Generating image via Segmind for topic: افکار مزاحم
+[2026-12-14T08:17:36.513Z] [INFO] Image saved: articles/1797236255904-intrusive-thoughts.jpg
+[2026-12-14T08:17:36.514Z] [INFO] Updated article with new image: 1797236255904-intrusive-thoughts.jpg
+[2026-12-14T08:17:36.521Z] [INFO] Updated blog.html with new article card
+[2026-12-14T08:17:36.522Z] [INFO] Updated sitemap.xml
+[2026-12-14T08:17:36.522Z] [INFO] Starting Vercel deployment...
+[2026-12-14T08:18:00.522Z] [INFO] Vercel deployment completed
+[2026-12-14T08:18:00.523Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
+[2026-12-14T08:21:00.704Z] [WARN] Post-deploy check: https://rahiltherapy.com/articles/1797236250917-intrusive-thoughts → 404 (new pages usually go live with the git-push deploy a few minutes later; notify-telegram.js waits for it and pings IndexNow)
+[2026-12-14T08:21:00.704Z] [INFO] ========== Automation Completed Successfully in 255.6s ==========
