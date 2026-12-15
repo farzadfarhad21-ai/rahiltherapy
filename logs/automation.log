@@ -2906,3 +2906,16 @@
 [2026-12-14T08:18:00.523Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
 [2026-12-14T08:21:00.704Z] [WARN] Post-deploy check: https://rahiltherapy.com/articles/1797236250917-intrusive-thoughts → 404 (new pages usually go live with the git-push deploy a few minutes later; notify-telegram.js waits for it and pings IndexNow)
 [2026-12-14T08:21:00.704Z] [INFO] ========== Automation Completed Successfully in 255.6s ==========
+[2026-12-15T08:16:40.806Z] [INFO] ========== Daily Automation Started ==========
+[2026-12-15T08:16:40.808Z] [INFO] Selected topic: اختلال شخصیت خودشیفته؛ نشانه‌ها، ریشه‌ها و زندگی در کنار فرد خودشیفته (Topic #9/74)
+[2026-12-15T08:16:40.810Z] [INFO] Refreshing existing article for topic: اختلال شخصیت خودشیفته؛ نشانه‌ها، ریشه‌ها و زندگی در کنار فرد خودشیفته (1789892284543-narcissism.html)
+[2026-12-15T08:18:07.550Z] [INFO] Article refreshed: articles/1789892284543-narcissism.html (1607w → 2074w)
+[2026-12-15T08:18:07.551Z] [INFO] Article refreshed: اختلال شخصیت خودشیفته؛ نشانه‌ها، ریشه‌ها و زندگی در کنار فرد خودشیفته
+[2026-12-15T08:18:07.553Z] [INFO] Updated blog.html (refreshed card + featured slot)
+[2026-12-15T08:18:07.554Z] [INFO] Updated sitemap.xml (lastmod bumped)
+[2026-12-15T08:18:07.555Z] [INFO] Starting Vercel deployment...
+[2026-12-15T08:18:29.022Z] [INFO] Vercel deployment completed
+[2026-12-15T08:18:29.023Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
+[2026-12-15T08:21:29.340Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1789892284543-narcissism → 200
+[2026-12-15T08:21:30.753Z] [INFO] IndexNow: submitted 2 URL(s) → 200
+[2026-12-15T08:21:30.753Z] [INFO] ========== Automation Completed Successfully in 289.9s ==========
