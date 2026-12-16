@@ -2919,3 +2919,16 @@
 [2026-12-15T08:21:29.340Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1789892284543-narcissism → 200
 [2026-12-15T08:21:30.753Z] [INFO] IndexNow: submitted 2 URL(s) → 200
 [2026-12-15T08:21:30.753Z] [INFO] ========== Automation Completed Successfully in 289.9s ==========
+[2026-12-16T08:16:43.495Z] [INFO] ========== Daily Automation Started ==========
+[2026-12-16T08:16:43.498Z] [INFO] Selected topic: احساس پوچی؛ وقتی زندگی پر است اما درون خالی (Topic #10/74)
+[2026-12-16T08:16:43.499Z] [INFO] Refreshing existing article for topic: احساس پوچی؛ وقتی زندگی پر است اما درون خالی (1791620269155-emptiness-feeling.html)
+[2026-12-16T08:17:40.259Z] [INFO] Article refreshed: articles/1791620269155-emptiness-feeling.html (778w → 1331w)
+[2026-12-16T08:17:40.259Z] [INFO] Article refreshed: احساس پوچی؛ وقتی زندگی پر است اما درون خالی
+[2026-12-16T08:17:40.262Z] [INFO] Updated blog.html (refreshed card + featured slot)
+[2026-12-16T08:17:40.262Z] [INFO] Updated sitemap.xml (lastmod bumped)
+[2026-12-16T08:17:40.263Z] [INFO] Starting Vercel deployment...
+[2026-12-16T08:18:09.110Z] [INFO] Vercel deployment completed
+[2026-12-16T08:18:09.110Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
+[2026-12-16T08:21:09.519Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1791620269155-emptiness-feeling → 200
+[2026-12-16T08:21:10.893Z] [INFO] IndexNow: submitted 2 URL(s) → 200
+[2026-12-16T08:21:10.893Z] [INFO] ========== Automation Completed Successfully in 267.4s ==========
