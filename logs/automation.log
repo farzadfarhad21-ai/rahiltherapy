@@ -2932,3 +2932,16 @@
 [2026-12-16T08:21:09.519Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1791620269155-emptiness-feeling → 200
 [2026-12-16T08:21:10.893Z] [INFO] IndexNow: submitted 2 URL(s) → 200
 [2026-12-16T08:21:10.893Z] [INFO] ========== Automation Completed Successfully in 267.4s ==========
+[2026-12-17T08:16:51.856Z] [INFO] ========== Daily Automation Started ==========
+[2026-12-17T08:16:51.859Z] [INFO] Selected topic: افسردگی پس از موفقیت؛ چرا رسیدن به هدف حال ما را خوب نکرد (Topic #11/74)
+[2026-12-17T08:16:51.861Z] [INFO] Refreshing existing article for topic: افسردگی پس از موفقیت؛ چرا رسیدن به هدف حال ما را خوب نکرد (1791706692534-success-depression.html)
+[2026-12-17T08:17:55.197Z] [INFO] Article refreshed: articles/1791706692534-success-depression.html (799w → 1514w)
+[2026-12-17T08:17:55.198Z] [INFO] Article refreshed: افسردگی پس از موفقیت؛ چرا رسیدن به هدف حال ما را خوب نکرد
+[2026-12-17T08:17:55.200Z] [INFO] Updated blog.html (refreshed card + featured slot)
+[2026-12-17T08:17:55.201Z] [INFO] Updated sitemap.xml (lastmod bumped)
+[2026-12-17T08:17:55.202Z] [INFO] Starting Vercel deployment...
+[2026-12-17T08:18:24.023Z] [INFO] Vercel deployment completed
+[2026-12-17T08:18:24.023Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
+[2026-12-17T08:21:24.473Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1791706692534-success-depression → 200
+[2026-12-17T08:21:25.286Z] [INFO] IndexNow: submitted 2 URL(s) → 200
+[2026-12-17T08:21:25.286Z] [INFO] ========== Automation Completed Successfully in 273.4s ==========
