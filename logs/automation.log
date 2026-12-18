@@ -2945,3 +2945,16 @@
 [2026-12-17T08:21:24.473Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1791706692534-success-depression → 200
 [2026-12-17T08:21:25.286Z] [INFO] IndexNow: submitted 2 URL(s) → 200
 [2026-12-17T08:21:25.286Z] [INFO] ========== Automation Completed Successfully in 273.4s ==========
+[2026-12-18T08:16:48.506Z] [INFO] ========== Daily Automation Started ==========
+[2026-12-18T08:16:48.509Z] [INFO] Selected topic: افسردگی وجودی؛ تفاوت آن با افسردگی بالینی و مسیر درمان (Topic #12/74)
+[2026-12-18T08:16:48.510Z] [INFO] Refreshing existing article for topic: افسردگی وجودی؛ تفاوت آن با افسردگی بالینی و مسیر درمان (1791793069592-existential-depression.html)
+[2026-12-18T08:17:45.126Z] [INFO] Article refreshed: articles/1791793069592-existential-depression.html (804w → 1432w)
+[2026-12-18T08:17:45.126Z] [INFO] Article refreshed: افسردگی وجودی؛ تفاوت آن با افسردگی بالینی و مسیر درمان
+[2026-12-18T08:17:45.129Z] [INFO] Updated blog.html (refreshed card + featured slot)
+[2026-12-18T08:17:45.130Z] [INFO] Updated sitemap.xml (lastmod bumped)
+[2026-12-18T08:17:45.131Z] [INFO] Starting Vercel deployment...
+[2026-12-18T08:18:11.454Z] [INFO] Vercel deployment completed
+[2026-12-18T08:18:11.454Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
+[2026-12-18T08:21:11.886Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1791793069592-existential-depression → 200
+[2026-12-18T08:21:12.753Z] [INFO] IndexNow: submitted 2 URL(s) → 200
+[2026-12-18T08:21:12.753Z] [INFO] ========== Automation Completed Successfully in 264.2s ==========
