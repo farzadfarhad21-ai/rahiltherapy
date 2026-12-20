@@ -2971,3 +2971,16 @@
 [2026-12-19T08:21:10.648Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1791879494049-anhedonia → 200
 [2026-12-19T08:21:11.902Z] [INFO] IndexNow: submitted 2 URL(s) → 200
 [2026-12-19T08:21:11.903Z] [INFO] ========== Automation Completed Successfully in 258.9s ==========
+[2026-12-20T08:16:45.190Z] [INFO] ========== Daily Automation Started ==========
+[2026-12-20T08:16:45.193Z] [INFO] Selected topic: بحران میانسالی؛ بازنگری در زندگی یا فروپاشی معنا (Topic #14/74)
+[2026-12-20T08:16:45.194Z] [INFO] Refreshing existing article for topic: بحران میانسالی؛ بازنگری در زندگی یا فروپاشی معنا (1791965887386-midlife-crisis.html)
+[2026-12-20T08:17:42.857Z] [INFO] Article refreshed: articles/1791965887386-midlife-crisis.html (705w → 1316w)
+[2026-12-20T08:17:42.859Z] [INFO] Article refreshed: بحران میانسالی؛ بازنگری در زندگی یا فروپاشی معنا
+[2026-12-20T08:17:42.862Z] [INFO] Updated blog.html (refreshed card + featured slot)
+[2026-12-20T08:17:42.862Z] [INFO] Updated sitemap.xml (lastmod bumped)
+[2026-12-20T08:17:42.864Z] [INFO] Starting Vercel deployment...
+[2026-12-20T08:18:09.995Z] [INFO] Vercel deployment completed
+[2026-12-20T08:18:09.995Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
+[2026-12-20T08:21:10.203Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1791965887386-midlife-crisis → 200
+[2026-12-20T08:21:11.511Z] [INFO] IndexNow: submitted 2 URL(s) → 200
+[2026-12-20T08:21:11.512Z] [INFO] ========== Automation Completed Successfully in 266.3s ==========
