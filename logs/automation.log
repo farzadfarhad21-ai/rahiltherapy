@@ -3010,3 +3010,16 @@
 [2026-12-22T08:21:03.243Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1792138680534-imposter-syndrome → 200
 [2026-12-22T08:21:04.423Z] [INFO] IndexNow: submitted 2 URL(s) → 200
 [2026-12-22T08:21:04.423Z] [INFO] ========== Automation Completed Successfully in 259.4s ==========
+[2026-12-23T08:17:04.791Z] [INFO] ========== Daily Automation Started ==========
+[2026-12-23T08:17:04.793Z] [INFO] Selected topic: زنان موفق و فشار نقش‌های هم‌زمان؛ وقتی همه‌چیز باید عالی باشد (Topic #17/74)
+[2026-12-23T08:17:04.794Z] [INFO] Refreshing existing article for topic: زنان موفق و فشار نقش‌های هم‌زمان؛ وقتی همه‌چیز باید عالی باشد (1792225077678-successful-women-pressure.html)
+[2026-12-23T08:18:08.029Z] [INFO] Article refreshed: articles/1792225077678-successful-women-pressure.html (676w → 1585w)
+[2026-12-23T08:18:08.029Z] [INFO] Article refreshed: زنان موفق و فشار نقش‌های هم‌زمان؛ وقتی همه‌چیز باید عالی باشد
+[2026-12-23T08:18:08.031Z] [INFO] Updated blog.html (refreshed card + featured slot)
+[2026-12-23T08:18:08.032Z] [INFO] Updated sitemap.xml (lastmod bumped)
+[2026-12-23T08:18:08.032Z] [INFO] Starting Vercel deployment...
+[2026-12-23T08:18:29.590Z] [INFO] Vercel deployment completed
+[2026-12-23T08:18:29.591Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
+[2026-12-23T08:21:29.924Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1792225077678-successful-women-pressure → 200
+[2026-12-23T08:21:30.728Z] [INFO] IndexNow: submitted 2 URL(s) → 200
+[2026-12-23T08:21:30.728Z] [INFO] ========== Automation Completed Successfully in 265.9s ==========
