@@ -3023,3 +3023,16 @@
 [2026-12-23T08:21:29.924Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1792225077678-successful-women-pressure → 200
 [2026-12-23T08:21:30.728Z] [INFO] IndexNow: submitted 2 URL(s) → 200
 [2026-12-23T08:21:30.728Z] [INFO] ========== Automation Completed Successfully in 265.9s ==========
+[2026-12-24T08:16:46.759Z] [INFO] ========== Daily Automation Started ==========
+[2026-12-24T08:16:46.762Z] [INFO] Selected topic: مقایسه در شبکه‌های اجتماعی؛ چرا زندگی دیگران بهتر به نظر می‌رسد (Topic #18/74)
+[2026-12-24T08:16:46.763Z] [INFO] Refreshing existing article for topic: مقایسه در شبکه‌های اجتماعی؛ چرا زندگی دیگران بهتر به نظر می‌رسد (1792311488744-social-comparison.html)
+[2026-12-24T08:17:51.517Z] [INFO] Article refreshed: articles/1792311488744-social-comparison.html (772w → 1536w)
+[2026-12-24T08:17:51.518Z] [INFO] Article refreshed: مقایسه در شبکه‌های اجتماعی؛ چرا زندگی دیگران بهتر به نظر می‌رسد
+[2026-12-24T08:17:51.520Z] [INFO] Updated blog.html (refreshed card + featured slot)
+[2026-12-24T08:17:51.521Z] [INFO] Updated sitemap.xml (lastmod bumped)
+[2026-12-24T08:17:51.522Z] [INFO] Starting Vercel deployment...
+[2026-12-24T08:18:18.869Z] [INFO] Vercel deployment completed
+[2026-12-24T08:18:18.869Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
+[2026-12-24T08:21:19.161Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1792311488744-social-comparison → 200
+[2026-12-24T08:21:20.385Z] [INFO] IndexNow: submitted 2 URL(s) → 200
+[2026-12-24T08:21:20.386Z] [INFO] ========== Automation Completed Successfully in 273.6s ==========
