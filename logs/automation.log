@@ -3036,3 +3036,16 @@
 [2026-12-24T08:21:19.161Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1792311488744-social-comparison → 200
 [2026-12-24T08:21:20.385Z] [INFO] IndexNow: submitted 2 URL(s) → 200
 [2026-12-24T08:21:20.386Z] [INFO] ========== Automation Completed Successfully in 273.6s ==========
+[2026-12-26T08:16:58.208Z] [INFO] ========== Daily Automation Started ==========
+[2026-12-26T08:16:58.210Z] [INFO] Selected topic: افزایش هوش هیجانی؛ تمرین‌های عملی برای رشد مهارت‌های هیجانی (Topic #20/74)
+[2026-12-26T08:16:58.211Z] [INFO] Refreshing existing article for topic: افزایش هوش هیجانی؛ تمرین‌های عملی برای رشد مهارت‌های هیجانی (1785141157563-emotional-intelligence.html)
+[2026-12-26T08:18:56.730Z] [INFO] Article refreshed: articles/1785141157563-emotional-intelligence.html (2667w → 2820w)
+[2026-12-26T08:18:56.731Z] [INFO] Article refreshed: افزایش هوش هیجانی: تمرین‌های عملی برای رشد مهارت‌های هیجانی در روابط
+[2026-12-26T08:18:56.733Z] [INFO] Updated blog.html (refreshed card + featured slot)
+[2026-12-26T08:18:56.734Z] [INFO] Updated sitemap.xml (lastmod bumped)
+[2026-12-26T08:18:56.735Z] [INFO] Starting Vercel deployment...
+[2026-12-26T08:19:18.370Z] [INFO] Vercel deployment completed
+[2026-12-26T08:19:18.370Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
+[2026-12-26T08:22:18.488Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1785141157563-emotional-intelligence → 200
+[2026-12-26T08:22:19.123Z] [INFO] IndexNow: submitted 2 URL(s) → 200
+[2026-12-26T08:22:19.123Z] [INFO] ========== Automation Completed Successfully in 320.9s ==========
