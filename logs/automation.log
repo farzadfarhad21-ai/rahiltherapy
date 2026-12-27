@@ -3049,3 +3049,16 @@
 [2026-12-26T08:22:18.488Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1785141157563-emotional-intelligence → 200
 [2026-12-26T08:22:19.123Z] [INFO] IndexNow: submitted 2 URL(s) → 200
 [2026-12-26T08:22:19.123Z] [INFO] ========== Automation Completed Successfully in 320.9s ==========
+[2026-12-27T08:17:00.581Z] [INFO] ========== Daily Automation Started ==========
+[2026-12-27T08:17:00.583Z] [INFO] Selected topic: مدیریت خشم از دیدگاه تئوری انتخاب؛ خشم به‌عنوان یک انتخاب رفتاری (Topic #21/74)
+[2026-12-27T08:17:00.584Z] [INFO] Refreshing existing article for topic: مدیریت خشم از دیدگاه تئوری انتخاب؛ خشم به‌عنوان یک انتخاب رفتاری (1783326882263-choice-theory.html)
+[2026-12-27T08:18:23.331Z] [INFO] Article refreshed: articles/1783326882263-choice-theory.html (1558w → 1822w)
+[2026-12-27T08:18:23.332Z] [INFO] Article refreshed: مدیریت خشم با تئوری انتخاب گلسر؛ خشم به‌عنوان یک انتخاب رفتاری
+[2026-12-27T08:18:23.333Z] [INFO] Updated blog.html (refreshed card + featured slot)
+[2026-12-27T08:18:23.334Z] [INFO] Updated sitemap.xml (lastmod bumped)
+[2026-12-27T08:18:23.334Z] [INFO] Starting Vercel deployment...
+[2026-12-27T08:18:44.674Z] [INFO] Vercel deployment completed
+[2026-12-27T08:18:44.674Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
+[2026-12-27T08:21:44.813Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1783326882263-choice-theory → 200
+[2026-12-27T08:21:45.444Z] [INFO] IndexNow: submitted 2 URL(s) → 200
+[2026-12-27T08:21:45.444Z] [INFO] ========== Automation Completed Successfully in 284.9s ==========
