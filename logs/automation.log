@@ -3062,3 +3062,16 @@
 [2026-12-27T08:21:44.813Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1783326882263-choice-theory → 200
 [2026-12-27T08:21:45.444Z] [INFO] IndexNow: submitted 2 URL(s) → 200
 [2026-12-27T08:21:45.444Z] [INFO] ========== Automation Completed Successfully in 284.9s ==========
+[2026-12-28T08:16:58.321Z] [INFO] ========== Daily Automation Started ==========
+[2026-12-28T08:16:58.323Z] [INFO] Selected topic: ضمیر ناخودآگاه؛ آنچه روان‌شناسی علمی می‌گوید و آنچه نمی‌گوید (Topic #22/74)
+[2026-12-28T08:16:58.324Z] [INFO] Refreshing existing article for topic: ضمیر ناخودآگاه؛ آنچه روان‌شناسی علمی می‌گوید و آنچه نمی‌گوید (1788596262622-subconscious.html)
+[2026-12-28T08:18:14.281Z] [INFO] Article refreshed: articles/1788596262622-subconscious.html (1832w → 1931w)
+[2026-12-28T08:18:14.282Z] [INFO] Article refreshed: ضمیر ناخودآگاه؛ آنچه روان‌شناسی علمی می‌گوید و آنچه نمی‌گوید
+[2026-12-28T08:18:14.284Z] [INFO] Updated blog.html (refreshed card + featured slot)
+[2026-12-28T08:18:14.285Z] [INFO] Updated sitemap.xml (lastmod bumped)
+[2026-12-28T08:18:14.285Z] [INFO] Starting Vercel deployment...
+[2026-12-28T08:18:36.484Z] [INFO] Vercel deployment completed
+[2026-12-28T08:18:36.485Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
+[2026-12-28T08:21:36.876Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1788596262622-subconscious → 200
+[2026-12-28T08:21:38.150Z] [INFO] IndexNow: submitted 2 URL(s) → 200
+[2026-12-28T08:21:38.150Z] [INFO] ========== Automation Completed Successfully in 279.8s ==========
