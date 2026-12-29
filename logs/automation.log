@@ -3075,3 +3075,16 @@
 [2026-12-28T08:21:36.876Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1788596262622-subconscious → 200
 [2026-12-28T08:21:38.150Z] [INFO] IndexNow: submitted 2 URL(s) → 200
 [2026-12-28T08:21:38.150Z] [INFO] ========== Automation Completed Successfully in 279.8s ==========
+[2026-12-29T08:16:46.082Z] [INFO] ========== Daily Automation Started ==========
+[2026-12-29T08:16:46.084Z] [INFO] Selected topic: وسواس آلودگی و شستشو؛ چرا شستن آرام نمی‌کند و درمان با ERP چگونه است (Topic #23/74)
+[2026-12-29T08:16:46.086Z] [INFO] Refreshing existing article for topic: وسواس آلودگی و شستشو؛ چرا شستن آرام نمی‌کند و درمان با ERP چگونه است (1792743455157-contamination-ocd.html)
+[2026-12-29T08:18:00.216Z] [INFO] Article refreshed: articles/1792743455157-contamination-ocd.html (1166w → 1889w)
+[2026-12-29T08:18:00.217Z] [INFO] Article refreshed: چرا شستن آرام نمی‌کند؟ وسواس آلودگی و درمان ERP
+[2026-12-29T08:18:00.220Z] [INFO] Updated blog.html (refreshed card + featured slot)
+[2026-12-29T08:18:00.221Z] [INFO] Updated sitemap.xml (lastmod bumped)
+[2026-12-29T08:18:00.222Z] [INFO] Starting Vercel deployment...
+[2026-12-29T08:18:26.257Z] [INFO] Vercel deployment completed
+[2026-12-29T08:18:26.258Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
+[2026-12-29T08:21:26.621Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1792743455157-contamination-ocd → 200
+[2026-12-29T08:21:27.328Z] [INFO] IndexNow: submitted 2 URL(s) → 200
+[2026-12-29T08:21:27.328Z] [INFO] ========== Automation Completed Successfully in 281.2s ==========
