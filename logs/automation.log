@@ -3088,3 +3088,17 @@
 [2026-12-29T08:21:26.621Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1792743455157-contamination-ocd → 200
 [2026-12-29T08:21:27.328Z] [INFO] IndexNow: submitted 2 URL(s) → 200
 [2026-12-29T08:21:27.328Z] [INFO] ========== Automation Completed Successfully in 281.2s ==========
+[2026-12-30T08:16:48.121Z] [INFO] ========== Daily Automation Started ==========
+[2026-12-30T08:16:48.124Z] [INFO] Selected topic: تاب‌آوری؛ چه چیزی باعث می‌شود بعضی افراد پس از بحران بازسازی کنند (Topic #24/74)
+[2026-12-30T08:16:48.126Z] [INFO] Refreshing existing article for topic: تاب‌آوری؛ چه چیزی باعث می‌شود بعضی افراد پس از بحران بازسازی کنند (1785312396460-resilience.html)
+[2026-12-30T08:19:01.592Z] [WARN] Refresh attempt 1 unparseable: stop_reason=max_tokens (TRUNCATED — raise MAX_OUTPUT_TOKENS), output_tokens=20000, has <article=true, has </article>=false, starts: "<!--DESCRIPTION:تاب‌آوری استعداد ذاتی نیست؛ تفسیر بحران، حمایت اجتماعی، تنظیم هیجان و شفقت به خود تعیین می‌کنند پس از شکست بشکنیم یا بازسازی کنیم.-->\n<article c"
+[2026-12-30T08:20:20.364Z] [INFO] Article refreshed: articles/1785312396460-resilience.html (2346w → 2706w)
+[2026-12-30T08:20:20.365Z] [INFO] Article refreshed: تاب‌آوری پس از شکست: چرا مسیر بازسازی برای همه یکسان نیست؟
+[2026-12-30T08:20:20.367Z] [INFO] Updated blog.html (refreshed card + featured slot)
+[2026-12-30T08:20:20.368Z] [INFO] Updated sitemap.xml (lastmod bumped)
+[2026-12-30T08:20:20.369Z] [INFO] Starting Vercel deployment...
+[2026-12-30T08:20:46.576Z] [INFO] Vercel deployment completed
+[2026-12-30T08:20:46.577Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
+[2026-12-30T08:23:46.871Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1785312396460-resilience → 200
+[2026-12-30T08:23:48.019Z] [INFO] IndexNow: submitted 2 URL(s) → 200
+[2026-12-30T08:23:48.019Z] [INFO] ========== Automation Completed Successfully in 419.9s ==========
