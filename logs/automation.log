@@ -3102,3 +3102,16 @@
 [2026-12-30T08:23:46.871Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1785312396460-resilience → 200
 [2026-12-30T08:23:48.019Z] [INFO] IndexNow: submitted 2 URL(s) → 200
 [2026-12-30T08:23:48.019Z] [INFO] ========== Automation Completed Successfully in 419.9s ==========
+[2026-12-31T08:16:46.623Z] [INFO] ========== Daily Automation Started ==========
+[2026-12-31T08:16:46.625Z] [INFO] Selected topic: دسته‌بندی احساسات؛ چرا نام‌گذاری دقیق هیجان‌ها آن‌ها را قابل‌مدیریت می‌کند (Topic #25/74)
+[2026-12-31T08:16:46.627Z] [INFO] Refreshing existing article for topic: دسته‌بندی احساسات؛ چرا نام‌گذاری دقیق هیجان‌ها آن‌ها را قابل‌مدیریت می‌کند (1788855461654-emotion-vocabulary.html)
+[2026-12-31T08:18:28.607Z] [INFO] Article refreshed: articles/1788855461654-emotion-vocabulary.html (2126w → 2389w)
+[2026-12-31T08:18:28.608Z] [INFO] Article refreshed: دسته‌بندی احساسات؛ چرا نام‌گذاری دقیق هیجان‌ها آن‌ها را قابل‌مدیریت می‌کند
+[2026-12-31T08:18:28.610Z] [INFO] Updated blog.html (refreshed card + featured slot)
+[2026-12-31T08:18:28.611Z] [INFO] Updated sitemap.xml (lastmod bumped)
+[2026-12-31T08:18:28.611Z] [INFO] Starting Vercel deployment...
+[2026-12-31T08:18:53.567Z] [INFO] Vercel deployment completed
+[2026-12-31T08:18:53.568Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
+[2026-12-31T08:21:53.825Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1788855461654-emotion-vocabulary → 200
+[2026-12-31T08:21:55.062Z] [INFO] IndexNow: submitted 2 URL(s) → 200
+[2026-12-31T08:21:55.062Z] [INFO] ========== Automation Completed Successfully in 308.4s ==========
