@@ -3115,3 +3115,17 @@
 [2026-12-31T08:21:53.825Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1788855461654-emotion-vocabulary → 200
 [2026-12-31T08:21:55.062Z] [INFO] IndexNow: submitted 2 URL(s) → 200
 [2026-12-31T08:21:55.062Z] [INFO] ========== Automation Completed Successfully in 308.4s ==========
+[2027-01-01T08:16:45.670Z] [INFO] ========== Daily Automation Started ==========
+[2027-01-01T08:16:45.673Z] [INFO] Selected topic: مدیریت استرس؛ تفکیک آنچه در کنترل ماست از آنچه نیست (Topic #26/74)
+[2027-01-01T08:16:45.674Z] [INFO] Refreshing existing article for topic: مدیریت استرس؛ تفکیک آنچه در کنترل ماست از آنچه نیست (1789114682415-stress-management.html)
+[2027-01-01T08:18:49.656Z] [WARN] Refresh attempt 1 unparseable: stop_reason=max_tokens (TRUNCATED — raise MAX_OUTPUT_TOKENS), output_tokens=20000, has <article=true, has </article>=false, starts: "<!--DESCRIPTION:چگونه با تفکیک دایره‌ی کنترل، نفوذ و بی‌اختیاری، نگرانی مزمن و عدم قطعیت را مدیریت کنید؛ راهکارهای بالینی برای زندگی دور از وطن.-->\n<article cla"
+[2027-01-01T08:20:26.060Z] [INFO] Article refreshed: articles/1789114682415-stress-management.html (2208w → 2476w)
+[2027-01-01T08:20:26.061Z] [INFO] Article refreshed: مدیریت استرس؛ تفکیک آنچه در کنترل ماست از آنچه نیست
+[2027-01-01T08:20:26.063Z] [INFO] Updated blog.html (refreshed card + featured slot)
+[2027-01-01T08:20:26.064Z] [INFO] Updated sitemap.xml (lastmod bumped)
+[2027-01-01T08:20:26.064Z] [INFO] Starting Vercel deployment...
+[2027-01-01T08:20:52.093Z] [INFO] Vercel deployment completed
+[2027-01-01T08:20:52.093Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
+[2027-01-01T08:23:52.427Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1789114682415-stress-management → 200
+[2027-01-01T08:23:53.045Z] [INFO] IndexNow: submitted 2 URL(s) → 200
+[2027-01-01T08:23:53.045Z] [INFO] ========== Automation Completed Successfully in 427.4s ==========
