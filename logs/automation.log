@@ -3129,3 +3129,17 @@
 [2027-01-01T08:23:52.427Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1789114682415-stress-management → 200
 [2027-01-01T08:23:53.045Z] [INFO] IndexNow: submitted 2 URL(s) → 200
 [2027-01-01T08:23:53.045Z] [INFO] ========== Automation Completed Successfully in 427.4s ==========
+[2027-01-02T08:17:01.900Z] [INFO] ========== Daily Automation Started ==========
+[2027-01-02T08:17:01.902Z] [INFO] Selected topic: مدیریت زمان؛ چرا برنامه‌ریزی بدون مرزگذاری شکست می‌خورد (Topic #27/74)
+[2027-01-02T08:17:01.903Z] [INFO] Refreshing existing article for topic: مدیریت زمان؛ چرا برنامه‌ریزی بدون مرزگذاری شکست می‌خورد (1789201063211-time-management.html)
+[2027-01-02T08:19:15.816Z] [WARN] Refresh attempt 1 unparseable: stop_reason=max_tokens (TRUNCATED — raise MAX_OUTPUT_TOKENS), output_tokens=20000, has <article=true, has </article>=false, starts: "<!--DESCRIPTION:چرا برنامه‌ی دقیق و تقویم منظم هم کافی نیست؟ با ابزارهای CBT و طرحواره‌درمانی یاد بگیرید از برنامه‌تان با مرزگذاری محافظت کنید.-->\n<article clas"
+[2027-01-02T08:21:10.692Z] [INFO] Article refreshed: articles/1789201063211-time-management.html (2377w → 2637w)
+[2027-01-02T08:21:10.693Z] [INFO] Article refreshed: مدیریت زمان؛ چرا برنامه‌ریزی بدون مرزگذاری شکست می‌خورد
+[2027-01-02T08:21:10.695Z] [INFO] Updated blog.html (refreshed card + featured slot)
+[2027-01-02T08:21:10.695Z] [INFO] Updated sitemap.xml (lastmod bumped)
+[2027-01-02T08:21:10.696Z] [INFO] Starting Vercel deployment...
+[2027-01-02T08:21:32.903Z] [INFO] Vercel deployment completed
+[2027-01-02T08:21:32.904Z] [INFO] Post-deploy check: waiting 3min for Vercel to propagate...
+[2027-01-02T08:24:33.196Z] [INFO] Post-deploy check PASSED: https://rahiltherapy.com/articles/1789201063211-time-management → 200
+[2027-01-02T08:24:34.439Z] [INFO] IndexNow: submitted 2 URL(s) → 200
+[2027-01-02T08:24:34.439Z] [INFO] ========== Automation Completed Successfully in 452.5s ==========
